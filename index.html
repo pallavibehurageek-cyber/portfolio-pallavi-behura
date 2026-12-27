@@ -1,156 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PALLAVI BEHURA | Interactive Resume & Playground</title>
-  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/female-profile.png">
-  <style>html { scroll-behavior: smooth; }</style>
-  <!-- AOS Animate On Scroll CSS -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
-  <!-- Your advanced JS code -->
-  <script defer src="script.js"></script>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pallavi Behura — RTL design, verification, SoC architecture, DSP and AI hardware engineering portfolio.">
+<title>Pallavi Behura | RTL · SoC · AI Hardware</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--text:#edf4ff;--muted:#a5b4c8;--line:#263850;--cyan:#5eead4;--blue:#7dd3fc;--violet:#c4b5fd}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17314a 0,transparent 38%),var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}a{color:var(--cyan);text-decoration:none}a:hover{color:#fff}header{max-width:1120px;margin:auto;padding:26px 28px;display:flex;justify-content:space-between;align-items:center;gap:20px}header .brand{font-weight:800;letter-spacing:.08em}nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}nav a{color:var(--muted)}main{max-width:1120px;margin:auto;padding:20px 28px 80px}.eyebrow{font:500 .78rem 'DM Mono';letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:1.02;letter-spacing:-.06em;margin:14px 0}h2{font-size:1.65rem;letter-spacing:-.03em;margin:0 0 20px}.hero{padding:75px 0 62px;max-width:900px}.hero p{font-size:1.12rem;color:var(--muted);max-width:780px}.accent{color:var(--cyan)}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 17px;border:1px solid var(--line);border-radius:8px;color:var(--text);font-weight:700}.btn.primary{background:var(--cyan);color:#08201f;border-color:var(--cyan)}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.chip{font: .76rem 'DM Mono';padding:6px 10px;border:1px solid var(--line);border-radius:99px;color:var(--muted)}section{padding:36px 0;border-top:1px solid var(--line)}.intro{max-width:850px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{background:linear-gradient(145deg,var(--panel),#0d1625);border:1px solid var(--line);border-radius:13px;padding:21px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:#4e8190}.card.featured{border-color:#276c70}.card h3{margin:0 0 5px;font-size:1.08rem}.meta{font: .72rem 'DM Mono';color:var(--cyan);text-transform:uppercase;letter-spacing:.06em}.card p{font-size:.91rem;color:var(--muted);margin:10px 0 13px}.links{font-size:.86rem;font-weight:700}.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.skill{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.skill h3{font-size:.94rem;color:var(--blue);margin:0 0 8px}.skill p{font-size:.86rem;color:var(--muted);margin:0}.timeline{display:grid;grid-template-columns:1fr 1fr;gap:14px}.timeline .card p{margin-bottom:0}.foot{color:var(--muted);font-size:.85rem;padding-top:25px}@media(max-width:700px){header{align-items:flex-start;flex-direction:column}nav{gap:12px}.grid,.skills,.timeline{grid-template-columns:1fr}.hero{padding-top:40px}main{padding-left:20px;padding-right:20px}}
+</style></head>
 <body>
-  <header>
-    <div class="header-left">
-      <h1>PALLAVI BEHURA</h1>
-      <h2>B.Tech ECE Student & Frontend Enthusiast</h2>
-    </div>
-    <img class="avatar" src="https://img.icons8.com/color/96/female-profile.png"
-         alt="Female Avatar of Pallavi Behura" data-aos="zoom-in" data-aos-delay="150">
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <!-- ABOUT SECTION -->
-  <section id="about" data-aos="fade-up">
-    <h3>About Me</h3>
-    <p>
-      Hi, I’m Pallavi Behura—a passionate Electronics & Communication student and web developer who believes technology is most powerful when fused with creativity.
-      <br><br>
-      I thrive at the intersection of design and logic—building solutions that are aesthetic, efficient, and human-centered. From circuits to code, I love crafting experiences that merge functionality and imagination.
-      <br><br>
-      I’m constantly curious, learning, and eager to make my mark in frontend development and digital innovation. Let’s connect ideas with real-world impact!
-    </p>
-  </section>
-
-  <!-- SKILLS SECTION -->
-  <section id="skills" data-aos="zoom-in">
-    <h3>Skills Playground</h3>
-
-    <div class="skill-badge">
-      <strong>Favorite Tech Stack:</strong>
-      <span class="badge" data-aos="zoom-in" data-aos-delay="100">JavaScript</span>
-      <span class="badge" data-aos="zoom-in" data-aos-delay="200">HTML5</span>
-      <span class="badge" data-aos="zoom-in" data-aos-delay="300">CSS3</span>
-      <span class="badge" data-aos="zoom-in" data-aos-delay="400">IoT Projects</span>
-    </div>
-
-    <!-- JS TESTER -->
-    <div class="skill-block" data-aos="fade-up" data-aos-delay="0">
-      <h4>🧠 JavaScript Tester</h4>
-      <textarea id="jsinput">// Try JavaScript here!</textarea>
-      <button onclick="runCode()">Run</button>
-      <pre id="jsoutput"></pre>
-    </div>
-
-    <!-- COUNTER -->
-    <div class="animated-counter" data-aos="fade-up" data-aos-delay="100">
-      <span id="counter">0</span> Lines of Code Written
-      <button id="countBtn">+</button>
-    </div>
-
-    <!-- BUTTON DESIGNER -->
-    <div class="skill-block" data-aos="fade-up" data-aos-delay="200">
-      <h4>🎨 Design Your Button</h4>
-      <label for="btnColor">Pick a color:</label>
-      <input type="color" id="btnColor" value="#e65c4f">
-      <br><br>
-      <label for="radius">Roundness (0–30):</label>
-      <input type="range" id="radius" min="0" max="30" value="10">
-      <br><br>
-      <button id="styledBtn">Preview Button</button>
-    </div>
-
-    <!-- COLOR MIXER -->
-    <div class="skill-block" data-aos="fade-up" data-aos-delay="300">
-      <h4>🌈 Color Mixer</h4>
-      <label>R: <input type="range" id="rRange" min="0" max="255" value="120"></label>
-      <label>G: <input type="range" id="gRange" min="0" max="255" value="200"></label>
-      <label>B: <input type="range" id="bRange" min="0" max="255" value="200"></label>
-      <div id="colorBox" style="width:100%;height:45px;margin-top:8px;border-radius:6px;border:1px solid #ccc;"></div>
-      <p id="rgbVals"></p>
-    </div>
-
-    <!-- QUIZ -->
-    <div class="skill-block" data-aos="fade-up" data-aos-delay="400">
-      <h4>💡 Quick JS Quiz</h4>
-      <p>Which tag is used to include JavaScript inside HTML?</p>
-      <button onclick="quizAnswer('script')">script</button>
-      <button onclick="quizAnswer('style')">style</button>
-      <button onclick="quizAnswer('link')">link</button>
-      <p id="quizResult"></p>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" data-aos="fade-right">
-    <h3>Projects</h3>
-    <ul id="projectList">
-      <li data-aos="slide-left" data-aos-delay="100"><strong>Smart Home Dashboard:</strong> Web-based smart control system combining JS and Arduino hardware integration.</li>
-      <li data-aos="slide-left" data-aos-delay="250"><strong>Portfolio Website:</strong> Fully responsive, self-coded personal portfolio showcasing interactivity with HTML, CSS, and JS.</li>
-      <li data-aos="slide-left" data-aos-delay="400"><strong>Learning Hub:</strong> Mini challenges that make JavaScript concepts fun and approachable for new learners.</li>
-    </ul>
-  </section>
-<section id="linkedin-badge" data-aos="fade-up">
-  <h3>Connect with me on LinkedIn</h3>
-  <div class="linkedin-badge">
-    <script type="text/javascript" src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
-    <div class="LI-profile-badge"
-        data-version="v1"
-        data-size="large"
-        data-locale="en_US"
-        data-type="vertical"
-        data-theme="light"
-        data-vanity="pallavi-behura-547329214">
-      <a class="LI-simple-link" href='https://www.linkedin.com/in/pallavi-behura-547329214?trk=profile-badge'>Pallavi Behura</a>
-    </div>
-  </div>
-</section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" data-aos="fade-left">
-    <h3>Contact Me</h3>
-    <form id="contactForm" action="https://formspree.io/f/mkgpgwjl" method="POST">
-      <input type="text" name="name" placeholder="Your Name (required)" required />
-      <input type="email" name="email" placeholder="Your Email (required)" required />
-      <textarea name="message" placeholder="Your Message (required)" required></textarea>
-      <button type="submit">Send Message 🚀</button>
-    </form>
-    <div class="feedback"></div>
-
-    <div class="alt-contact" data-aos="fade-up" data-aos-delay="200">
-      <p><strong>Connect with me directly:</strong></p>
-      <a href="mailto:pallavibehurageek@gmail.com" class="badge" data-aos="zoom-in" data-aos-delay="220">Email</a>
-      <a href="https://www.linkedin.com/in/pallavi-behura-547329214/" target="_blank" class="badge" data-aos="zoom-in" data-aos-delay="260">LinkedIn</a>
-      <a href="https://github.com/pallavibehurageek-cyber" target="_blank" class="badge" data-aos="zoom-in" data-aos-delay="300">GitHub</a>
-    </div>
-  </section>
-  <footer>
-    Made with ❤️ by Pallavi Behura &mdash; © 2025
-  </footer>
-
-  <!-- AOS SCROLL ANIMATION LIBRARY -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <script>
-    AOS.init({ duration: 850, once: true });
-  </script>
-</body>
-</html>
-
+<header><div class="brand">PB<span class="accent">.</span> / ENGINEERING</div><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero"><div class="eyebrow">Prefinal-Year B.Tech ECE · Class of 2028 · Hyderabad, India</div><h1>Building <span class="accent">digital hardware</span><br>from architecture to RTL.</h1><p>I’m Pallavi Behura — an ECE student working across RTL design and verification, RISC-V/SoC architecture, DSP accelerators, low-precision AI hardware, ReRAM compute-in-memory and hardware security.</p><div class="actions"><a class="btn primary" href="#projects">Explore selected work ↗</a><a class="btn" href="https://github.com/pallavibehurageek-cyber">GitHub profile</a><a class="btn" href="https://www.linkedin.com/in/pallavi-behura-547329214/">LinkedIn</a><a class="btn" href="mailto:pallavibehurageek@gmail.com">Contact</a></div><div class="chips"><span class="chip">SystemVerilog / Verilog</span><span class="chip">UVM / SVA</span><span class="chip">RISC-V / AMBA</span><span class="chip">FFT / DSP</span><span class="chip">AI Hardware</span><span class="chip">ASIC PPA</span></div></div>
+<section id="about"><div class="eyebrow">01 / Profile</div><h2>Engineering mindset</h2><p class="intro">I take hardware ideas through architecture, RTL implementation, simulation, debugging and verification, then study their implementation trade-offs. My work ranges from bus-connected peripherals and processor-based systems to compute-intensive datapaths, analog-aware models and side-channel evaluation. I value reproducible experiments, clear verification boundaries and measured claims.</p></section>
+<section id="projects"><div class="eyebrow">02 / Selected work</div><h2>Advanced projects</h2><div class="grid">
+<article class="card featured"><div class="meta">Hardware security · SystemVerilog</div><h3>MaskCore — Side-Channel-Aware CNN Accelerator</h3><p>Baseline and arithmetic-masked CNN datapaths with functional testbenches, first-/second-order TVLA, ADLA, gate-level SDF/glitch-aware analysis and 45 nm area/timing collateral. Results are scoped to the documented evaluation setup.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/MaskCore-CNN-Accelerator">Repository ↗</a></article>
+<article class="card featured"><div class="meta">Analog CIM · ReRAM · AI hardware</div><h3>ReRAM-CIM-LGC — FP2 Differential 2T2R Accelerator</h3><p>Designed and implemented an FP2-E1M0 CNN accelerator using differential 2T2R ReRAM crossbars. Python inference and resistive-network models, ngspice validation, Verilog-A device model and SystemVerilog streaming RTL. Modeled ResNet-18/CIFAR-10 readout matched 92.4–92.8% FP2 digital accuracy across B=M=32–256; simulation, not silicon.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/FP2-2T2R-ReRAM-CIM-LGC">Repository ↗</a></article>
+<article class="card"><div class="meta">DSP · RTL optimization</div><h3>4096-Point FFT/IFFT Accelerator</h3><p>ROM-free radix-16³ continuous-flow FFT/IFFT with occupancy-driven clock gating, reduced-cycle CORDIC and memory word-length optimization. Reported 19.08% area reduction, 7.8% lower latency and +4.4 dB SQNR versus reproduced 45 nm baseline.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/Jointly-Optimized-Continuous-Flow-4096-Point-FFT-IFFT-Accelerator">Repository ↗</a></article>
+<article class="card"><div class="meta">SoC · RISC-V · Custom compute</div><h3>StrataSilicon</h3><p>PicoRV32 RV32IM SoC with AXI4-Lite-to-APB, 8 KB BRAM, Q4.4 matrix engine and DDR3 MIG-side arbiter/DMA; separate five-stage RV32IM reference core and INT8 systolic accelerator.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/StrataSilicon">Repository ↗</a></article>
+<article class="card"><div class="meta">AI/ML hardware · Quantization</div><h3>Hessian-Guided BFP2 Accelerator</h3><p>Hessian-weighted K-Means grouping for 2-bit block-floating-point inference and a synthesizable SystemVerilog channel-scatter engine. Mixed-channel element-level end-to-end equivalence remains under development.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/Hessian-Guided-BFP2-Quantization-Accelerator">Repository ↗</a></article>
+<article class="card"><div class="meta">ASIC physical design · RTL</div><h3>8×8 Weight-Stationary Systolic Array</h3><p>64-PE MAC array with SPI loading/readback and 80/80 passing self-checking RTL testbench. Block-level RTL-to-GDS experiments across Sky130, ASAP7 and IHP SG13G2.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/8x8-Weight-Stationary-Systolic-Array">Repository ↗</a></article>
+<article class="card"><div class="meta">DSP · Design-space exploration</div><h3>EvoFFT — Mixed-Precision FFT Optimizer</h3><p>NSGA-II stage-wise FP4/FP8 exploration with generated Verilog butterflies. Zynq-7020 N=1024 implementation uses 2,280 LUTs at 29.62 dB SQNR.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/EvoFFT-StageWise-MixedPrecision-FFT-Optimizer">Repository ↗</a></article>
+<article class="card"><div class="meta">AMBA · Design verification</div><h3>AXI4-Lite PWM & APB RAM IP</h3><p>Memory-mapped peripheral RTL, independent AXI channel FSMs, WSTRB support, wait-state handling, scoreboards, assertions and verification collateral.</p><a class="links" href="https://github.com/pallavibehurageek-cyber/AXI4-Lite-PWM-Peripheral-RTL-UVM-Verification">AXI PWM ↗</a> · <a class="links" href="https://github.com/pallavibehurageek-cyber/APB-RAM-RTL-UVM-Verification">APB RAM ↗</a></article>
+</div></section>
+<section id="toolkit"><div class="eyebrow">03 / Technical toolkit</div><h2>Tools & technologies</h2><div class="skills">
+<div class="skill"><h3>RTL & Verification</h3><p>SystemVerilog, Verilog, VHDL, UVM components, SVA, scoreboards, functional coverage, Icarus Verilog, Verilator, Riviera-PRO, GTKWave.</p></div>
+<div class="skill"><h3>Architecture & Interfaces</h3><p>RISC-V RV32IM, PicoRV32, pipelining, hazards, forwarding, branch prediction, AXI4-Lite, APB, UART, SPI, PWM, BRAM, DMA.</p></div>
+<div class="skill"><h3>DSP & AI Hardware</h3><p>FFT/IFFT, CORDIC, fixed-point arithmetic, systolic arrays, BFP2, FP2-E1M0, FP4/FP8, quantization, PyTorch, NSGA-II.</p></div>
+<div class="skill"><h3>EDA & Modelling</h3><p>Vivado, Quartus, Yosys, Cadence Genus, OpenROAD, OpenSTA, OpenRAM, KLayout, ngspice, Verilog-A.</p></div>
+<div class="skill"><h3>Programming</h3><p>Python, C, C++, RISC-V Assembly, MATLAB, GNU Octave, Tcl, Bash, Git and GitHub.</p></div>
+<div class="skill"><h3>Hardware Security</h3><p>Arithmetic masking, TVLA, ADLA, gate-level SDF/glitch analysis, timing and area evaluation.</p></div>
+</div></section>
+<section id="experience"><div class="eyebrow">04 / Experience & recognition</div><h2>Engineering experience</h2><div class="timeline">
+<div class="card"><div class="meta">May 2026 · DRDL, Hyderabad</div><h3>Project Intern — S-Band Transmitter / Airborne Telemetry</h3><p>Reviewed RF block architecture and modulation stages; traced airborne telemetry signal flow.</p></div>
+<div class="card"><div class="meta">May 2025 · DRDL, Hyderabad</div><h3>Project Intern — Embedded Controller / FPGA</h3><p>VHDL behavioural modelling, Data Controller tasks, UART/RS-232 communication and NI Multisim simulation.</p></div>
+<div class="card"><div class="meta">Recognition</div><h3>Jijnasa 2K25 — Second Prize</h3><p>National-level technical paper presentation.</p></div>
+<div class="card"><div class="meta">Training</div><h3>NIELIT × SoCTeamup · IETE Hyderabad</h3><p>SoC/RTL bootcamp and 30-day Embedded IoT Application Development programme.</p></div>
+</div></section>
+<section id="contact"><div class="eyebrow">05 / Connect</div><h2>Let's build meaningful hardware.</h2><p class="intro">Open to RTL design, design verification, FPGA, ASIC and AI-hardware research/internship opportunities.</p><div class="actions"><a class="btn primary" href="mailto:pallavibehurageek@gmail.com">pallavibehurageek@gmail.com</a><a class="btn" href="https://github.com/pallavibehurageek-cyber">GitHub</a><a class="btn" href="https://www.linkedin.com/in/pallavi-behura-547329214/">LinkedIn</a></div></section>
+<div class="foot">© 2026 Pallavi Behura · Architecture → RTL → Verification → Optimization</div>
+</main></body></html>
